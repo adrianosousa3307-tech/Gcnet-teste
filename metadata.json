@@ -1,0 +1,6 @@
+{
+  "name": "GC NET Provedor",
+  "description": "Website oficial e portal premium da GC NET Provedor, apresentando internet de ultra performance 100% fibra óptica com tecnologia avançada e cobertura residencial e empresarial.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
